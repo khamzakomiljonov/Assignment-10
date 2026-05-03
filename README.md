@@ -1,1 +1,1 @@
-# Assignment-10
+# Assignment 10 - This assignment involved cleaning and standardizing messy customer data using Pandas to improve accuracy and usability. The objective was to learn how to handle missing values, fix data inconsistencies, remove duplicates, create useful features, and prepare raw data for reliable business analysis.
